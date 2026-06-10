@@ -2,6 +2,7 @@
   "name": "@martin.xyz/openapi-decorators",
   "description": "Auto-Generate OpenAPI specifications from Typescript decorators",
   "version": "0.1.2",
+  "license": "MIT",
   "author": {
     "name": "Martin PAUCOT",
     "email": "contact@martin-paucot.Fr"
